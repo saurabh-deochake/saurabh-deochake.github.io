@@ -12,7 +12,7 @@ Welcome all students to course CS 110- Introduction to Computer Science and Appl
 <img src='/assets/img/cs110.jpeg' width="500" height="300" align="middle">
 
 ## Fall 2017
-### Class Information
+## Class Information
 
 We will meet at following time and location for our classes.
 

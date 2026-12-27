@@ -6,6 +6,7 @@ authors:
   - name: "Ryan Murphy"
   - name: "Jeremiah Gearheart"
 date_published: "2025-10-17"
+date_modified: "2025-10-17"
 doi: "10.48550/arXiv.2510.16067"
 publisher: "Cornell University"
 publisher_url: "https://arxiv.org/abs/2510.16067"

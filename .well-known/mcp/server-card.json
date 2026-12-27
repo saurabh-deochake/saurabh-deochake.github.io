@@ -1,0 +1,17 @@
+{
+  "name": "saurabhdeochake.com",
+  "version": "1.0.0",
+  "description": "Research pages, publications, and blog posts by Saurabh Deochake, served as static HTML with ScholarlyArticle JSON-LD.",
+  "endpoint": "https://saurabhdeochake.com/",
+  "index": "https://saurabhdeochake.com/llms.txt",
+  "capabilities": {
+    "research": {
+      "description": "18 research pages with abstract, contributions, methodology, findings, BibTeX, and DOI links",
+      "entryPoint": "https://saurabhdeochake.com/publications/"
+    },
+    "blog": {
+      "description": "Blog posts on cloud, containers, and AI",
+      "entryPoint": "https://saurabhdeochake.com/blog/"
+    }
+  }
+}

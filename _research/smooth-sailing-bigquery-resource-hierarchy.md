@@ -7,6 +7,7 @@ authors:
   - name: "Saurabh Deochake"
     affiliation: "Twitter, Inc."
 date_published: "2022-06-10"
+date_modified: "2022-06-10"
 publisher: "Google Cloud"
 publisher_url: "https://cloud.google.com/blog/products/data-analytics/the-resource-hierarchy-for-adopting-google-cloud-bigquery-across-twitter"
 venue: "Google Cloud Blog"

@@ -5,6 +5,8 @@ authors:
   - name: "Saurabh Deochake"
   - name: "Gary Steelman"
   - name: "Vrushali Channapattan"
+date_published: "2023-01-01"
+date_modified: "2023-01-01"
 doi: "10.2139/ssrn.4330540"
 publisher: "Elsevier BV"
 publisher_url: "https://www.ssrn.com/abstract=4330540"

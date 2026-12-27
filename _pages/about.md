@@ -17,7 +17,7 @@ social: false  # includes social icons at the bottom of the page
 
 I currently work as a Senior Staff Infrastructure Engineer at SentinelOne in Colorado. My work focuses on building resilient, large-scale distributed systems and multi-cloud architectures. Previously, I held engineering roles at Twitter, Societe Generale, Intel, and NTT Data, where I specialized in infrastructure reliability and systems performance.
 
-### expertise & research
+## expertise & research
 Apart from my professional work, I am actively researching solutions for multi-party intelligent negotiation in Multi-agent Systems and their practical applications in Cloud Computing. 
 
 My core expertise includes:
@@ -28,7 +28,7 @@ My core expertise includes:
 
 I hold a master's degree in **Computer Science (Distributed Systems)** from **Rutgers University**, where I also served as a part-time lecturer in computer science.
 
-### beyond engineering
+## beyond engineering
 In my free time, I am usually on a road trip or hiking through the scenic trails of Colorado.
 
 
