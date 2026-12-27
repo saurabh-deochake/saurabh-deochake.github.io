@@ -30,7 +30,13 @@
     {{reference}}
     {%- else %}
     <!-- Title -->
-    <div class="title" itemprop="name">{{entry.title}}</div>
+    <div class="title" itemprop="name">
+      {%- if entry.research -%}
+      <a href="{{ entry.research | prepend: '/research/' | append: '/' | relative_url }}" itemprop="url">{{ entry.title }}</a>
+      {%- else -%}
+      {{ entry.title }}
+      {%- endif -%}
+    </div>
     <!-- Author -->
     <div class="author">
       {% assign author_array_size = entry.author_array | size %}
@@ -138,6 +144,12 @@
       {%- endif %}
       {%- if entry.bibtex_show %}
       <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
+      {%- endif %}
+      {%- if entry.doi %}
+      <a href="https://doi.org/{{ entry.doi }}" class="btn btn-sm z-depth-0" role="button">DOI</a>
+      {%- endif %}
+      {%- if entry.research %}
+      <a href="{{ entry.research | prepend: '/research/' | append: '/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">Page</a>
       {%- endif %}
       {%- if entry.html %}
       <a href="{{ entry.html }}" class="btn btn-sm z-depth-0" role="button" itemprop="url">HTML</a>
