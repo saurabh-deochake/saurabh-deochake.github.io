@@ -70,4 +70,4 @@ The evaluation reports 0.71% end-to-end tool-call overhead (about 6.5 ms of auth
 
 ## Source code and datasets
 
-The paper does not list public source code or datasets.
+The paper's artifacts are publicly available at [Zenodo (DOI 10.5281/zenodo.22775673)](https://doi.org/10.5281/zenodo.22775673). They include a Rust reference implementation of key derivation, beacon generation, and VerifyAuth (with an actix-web PEP), a Python reference implementation of about 1,200 lines for LangChain-, CrewAI-, and OpenAI-SDK-style agents, 22 numbered experiment scripts (exp1–exp22) with raw JSON outputs, and a Rust criterion benchmark harness. A README maps each experiment number to the paper section and table/figure it produces. The paper states that no dataset, human-subject data, or proprietary model is involved; the only external dependency is API access to GPT-4o-mini.
