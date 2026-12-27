@@ -42,7 +42,7 @@
 
 <!-- OpenGraph -->
 <meta property="og:site_name" content="{{ title }}" />
-<meta property="og:type" content="website" />
+<meta property="og:type" content="{% if page.layout == 'research' %}article{% else %}website{% endif %}" />
 <meta property="og:title"
     content="{%- if page.title -%}{{ title }} | {{ page.title }}{%- else -%}{{ title }}{%- endif -%}" />
 <meta property="og:url"
@@ -71,6 +71,9 @@
 {%- endif %}
 
 {%- if site.serve_schema_org %}
+{%- if page.layout == 'research' -%}
+  {%- include research_metadata.html -%}
+{%- else -%}
 
 <!-- Schema.org -->
 {%- comment -%} Social links generator for "sameAs schema" {%- endcomment %}
@@ -221,6 +224,9 @@
       }
     </script>
 {%- endif %}
+{%- endif %}
 
+{% if page.layout != 'research' %}
 <!-- Canonical URL -->
 <link rel="canonical" href="{{ page.url | prepend: site.baseurl | prepend: site.url | remove_first: 'index.html' }}">
+{% endif %}
