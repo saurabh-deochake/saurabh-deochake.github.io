@@ -1,0 +1,67 @@
+---
+layout: research
+title: "Cost Trade-offs of Reasoning and Non-Reasoning Large Language Models in Text-to-SQL"
+authors:
+  - name: "Saurabh Deochake"
+  - name: "Debajyoti Mukhopadhyay"
+date_published: "2025-12-26"
+arxiv_id: "2512.22364"
+pdf_url: "https://arxiv.org/pdf/2512.22364"
+pdf_rights_confirmed: true
+venue: "arXiv preprint arXiv:2512.22364"
+venue_type: "preprint"
+bibtex_file: "/assets/bibliography/cost-trade-offs-text-to-sql.bib"
+abstract: >
+  While Text-to-SQL systems achieve high accuracy, existing efficiency metrics like the Valid Efficiency Score prioritize execution time, a metric we show is fundamentally decoupled from consumption-based cloud billing. This paper evaluates cloud query execution cost trade-offs between reasoning and non-reasoning Large Language Models by performing 180 Text-to-SQL query executions across six LLMs on Google BigQuery using the 230 GB StackOverflow dataset. Our analysis reveals that reasoning models process 44.5% fewer bytes than non-reasoning counterparts while maintaining equivalent correctness at 96.7% to 100%, and that execution time correlates weakly with query cost at r = 0.16, indicating that speed optimization does not imply cost efficiency. Non-reasoning models also exhibit extreme cost variance of up to 3.4×, producing outliers exceeding 36 GB per query, over 20× the best model's 1.8 GB average, due to missing partition filters and inefficient joins. We identify these prevalent inefficiency patterns and provide deployment guidelines to mitigate financial risks in cost-sensitive enterprise environments.
+keywords:
+  - Text-to-SQL
+  - large language models
+  - reasoning models
+  - Google BigQuery
+  - cloud cost
+  - query optimization
+bibtex: |
+  @article{deochake2025cost,
+    title = {Cost Trade-offs of Reasoning and Non-Reasoning Large Language Models in Text-to-SQL},
+    author = {Deochake, Saurabh and Mukhopadhyay, Debajyoti},
+    journal = {arXiv preprint arXiv:2512.22364},
+    year = {2025},
+    archivePrefix = {arXiv},
+    eprint = {2512.22364},
+    primaryClass = {cs.CR}
+  }
+---
+
+## Abstract
+
+While Text-to-SQL systems achieve high accuracy, existing efficiency metrics like the Valid Efficiency Score prioritize execution time, a metric we show is fundamentally decoupled from consumption-based cloud billing. This paper evaluates cloud query execution cost trade-offs between reasoning and non-reasoning Large Language Models by performing 180 Text-to-SQL query executions across six LLMs on Google BigQuery using the 230 GB StackOverflow dataset. Our analysis reveals that reasoning models process 44.5% fewer bytes than non-reasoning counterparts while maintaining equivalent correctness at 96.7% to 100%, and that execution time correlates weakly with query cost at r = 0.16, indicating that speed optimization does not imply cost efficiency. Non-reasoning models also exhibit extreme cost variance of up to 3.4×, producing outliers exceeding 36 GB per query, over 20× the best model's 1.8 GB average, due to missing partition filters and inefficient joins. We identify these prevalent inefficiency patterns and provide deployment guidelines to mitigate financial risks in cost-sensitive enterprise environments.
+
+## Research problem
+
+Text-to-SQL efficiency metrics prioritize execution time, but execution time is decoupled from consumption-based cloud billing. The paper asks whether reasoning models trade off correctness against query cost.
+
+## Key contributions
+
+- An empirical study of 180 Text-to-SQL query executions across six LLMs on Google BigQuery using the 230 GB StackOverflow dataset.
+- Evidence that reasoning models process 44.5% fewer bytes than non-reasoning counterparts while maintaining equivalent correctness (96.7% to 100%).
+- Identification of inefficiency patterns (missing partition filters, inefficient joins) and deployment guidelines for cost-sensitive enterprise environments.
+
+## Methodology
+
+The study performs 180 Text-to-SQL query executions across six LLMs on Google BigQuery against the 230 GB StackOverflow dataset, measuring bytes processed, correctness, execution time, and query cost.
+
+## Evaluation and findings
+
+Execution time correlates weakly with query cost (r = 0.16), so speed optimization does not imply cost efficiency. Non-reasoning models show up to 3.4× cost variance, with outliers exceeding 36 GB per query versus a best-model average of 1.8 GB.
+
+## BibTeX
+
+{% highlight bibtex %}
+{{ page.bibtex }}
+{% endhighlight %}
+
+[Download the BibTeX file]({{ page.bibtex_file | relative_url }})
+
+## Source code and datasets
+
+The abstract does not mention public source code or datasets.
