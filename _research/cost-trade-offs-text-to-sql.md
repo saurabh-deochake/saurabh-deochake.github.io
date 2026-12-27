@@ -58,7 +58,7 @@ The study performs 180 Text-to-SQL query executions across six LLMs on Google Bi
 
 ## Evaluation and findings
 
-Execution time correlates weakly with query cost (r = 0.16), so speed optimization does not imply cost efficiency. Non-reasoning models show up to 3.4× cost variance, with outliers exceeding 36 GB per query versus a best-model average of 1.8 GB.
+Execution time correlates weakly with query cost (r = 0.16, R² = 0.026), so speed optimization does not imply cost efficiency. Reasoning models processed 44.5% fewer bytes on average than standard models (2,140 MB vs. 3,857 MB; p = 0.003, Cohen's d = 0.52), with the gap widening on complex queries (5,580 MB vs. 2,600 MB). The most efficient model, Opus 4.5 Thinking, averaged 1,789 MB per query versus 6,037 MB for the least efficient, GPT-5.1. Standard models show up to 3.4× cost variance, with outliers exceeding 36 GB per query versus a best-model average of 1.8 GB. The most common inefficiency was missing partition filters (up to 50% of applicable queries), followed by SELECT * and unintended cross joins. The paper notes limitations: a single platform (BigQuery) and one dataset (StackOverflow), a 30-query benchmark, single execution per model-query pair, and zero-shot prompting only.
 
 ## BibTeX
 
@@ -70,4 +70,4 @@ Execution time correlates weakly with query cost (r = 0.16), so speed optimizati
 
 ## Source code and datasets
 
-The abstract does not mention public source code or datasets.
+The paper releases experimental data — the 30 benchmark questions, generated SQL queries, execution metrics, and the prompt template — at [Zenodo (DOI 10.5281/zenodo.18070764)](https://doi.org/10.5281/zenodo.18070764). The paper was also published as an IEEE conference paper: 2026 IEEE 42nd International Conference on Data Engineering Workshops (ICDEW), pp. 134–141, DOI [10.1109/icdew71238.2026.00036](https://doi.org/10.1109/icdew71238.2026.00036).
