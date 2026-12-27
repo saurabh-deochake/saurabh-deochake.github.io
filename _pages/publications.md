@@ -3,7 +3,7 @@ layout: page
 permalink: /publications/
 title: publications
 description: Publications on cloud computing, FinOps, multi-agent systems, and zero-trust security.
-years: [2025, 2024, 2023, 2022, 2020, 2018, 2012]
+years: [2026, 2025, 2024, 2023, 2022, 2020, 2018, 2012]
 nav: true
 nav_order: 1
 ---
