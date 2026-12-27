@@ -9,7 +9,7 @@ categories: cloud
 ---
 
 
-# Setting up Kubernetes on CentOS 7
+## Setting up Kubernetes on CentOS 7
 
 ## 1) Introduction
 
