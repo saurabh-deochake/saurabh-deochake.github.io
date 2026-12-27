@@ -155,6 +155,9 @@ disqus_shortname: saurabhdeochake # put your disqus shortname
 # -----------------------------------------------------------------------------
 
 collections:
+  research:
+    output: true
+    permalink: /research/:path/
   news:
     defaults:
       layout: post
