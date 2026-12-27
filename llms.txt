@@ -1,10 +1,12 @@
-# Saurabh Deochake — Research
+# Saurabh Deochake
 
-> Research pages for Saurabh Deochake. Each page is a static, self-contained
-> summary of one publication (abstract, research problem, contributions,
-> methodology, findings, BibTeX, and links). Pages are listed below.
+> Personal website of Saurabh Deochake: research publications, a blog on
+> cloud, containers, and AI, and portfolio pages. Research pages are
+> static, self-contained summaries (abstract, research problem,
+> contributions, methodology, findings, BibTeX) with ScholarlyArticle
+> JSON-LD and Google Scholar citation metadata.
 
-## Publications
+## Research
 
 - [ABACUS: A FinOps Service for Cloud Cost Optimization](https://saurabhdeochake.com/research/abacus-finops-cloud-cost-optimization/) (DOI: 10.48550/arXiv.2501.14753)
 - [An Agent-based Cloud Service Negotiation in Hybrid Cloud Computing](https://saurabhdeochake.com/research/agent-based-cloud-service-negotiation/) (DOI: 10.1007/978-981-15-8289-9_55)
@@ -25,9 +27,28 @@
 - [ToolGuardian: Declarative Security for AI Agent-Tool Interactions](https://saurabhdeochake.com/research/toolguardian-declarative-security-agent-tools/) (DOI: 10.48550/arXiv.2607.21835)
 - [Trends and Directions in Computer and Information Technology Research: An Evaluative Overview](https://saurabhdeochake.com/research/trends-directions-computer-information-technology/) (DOI: 10.5120/ijca2023923183)
 
+## Site
+
+- [About](https://saurabhdeochake.com/about/)
+- [Publications](https://saurabhdeochake.com/publications/)
+- [CV](https://saurabhdeochake.com/cv/)
+- [Projects](https://saurabhdeochake.com/projects/)
+- [Teaching](https://saurabhdeochake.com/teaching/)
+- [Blog](https://saurabhdeochake.com/blog/)
+
+## Blog posts
+
+- [LXC - In a Nutshell](https://saurabhdeochake.com/blog/lxc/) (2014-02-14)
+- [[Solved] Python Pynotify- gio.Error: The connection is closed](https://saurabhdeochake.com/blog/python-gio/) (2015-03-15)
+- [Kubernetes on CentOS 7.0](https://saurabhdeochake.com/blog/kubernetes-centos/) (2017-07-24)
+- [Cgroups and Containers](https://saurabhdeochake.com/blog/cgroups/) (2017-08-26)
+- [Libvirt - a virtual machine management API](https://saurabhdeochake.com/blog/libvirt/) (2017-08-27)
+- [LXC Containers Not Authorized to Change Passwords](https://saurabhdeochake.com/blog/lxc-troubleshooting/) (2018-05-17)
+- [Cloud Cost Optimization - Strategies and Case Studies](https://saurabhdeochake.com/blog/cost-optimization/) (2023-07-30)
+- [Trends in Computer Science and Information Technology Research](https://saurabhdeochake.com/blog/trends-in-research/) (2023-11-25)
+- [What I Learned Writing a Comprehensive Review on Cloud Cost Optimization](https://saurabhdeochake.com/blog/cloud-cost-optimization-what-the-data-says/) (2025-01-19)
+
 ## Notes
 
-- The Publications index is at https://saurabhdeochake.com/publications/
-- Each research page includes a `ScholarlyArticle` JSON-LD block and
-  Google Scholar citation metadata.
-- BibTeX files are downloadable from each research page.
+- Research pages include a downloadable .bib file and DOI/publisher links.
+- The Publications index lists all entries by year.
