@@ -1,7 +1,7 @@
 {
   "name": "saurabhdeochake.com",
   "version": "1.0.0",
-  "description": "Research pages, publications, and blog posts by Saurabh Deochake, served as static HTML with ScholarlyArticle JSON-LD.",
+  "description": "Personal website of Saurabh Deochake, covering research publications and blog posts on interesting problems in Cloud Computing and AI Security.",
   "endpoint": "https://saurabhdeochake.com/",
   "index": "https://saurabhdeochake.com/llms.txt",
   "capabilities": {

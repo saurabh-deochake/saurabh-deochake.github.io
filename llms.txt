@@ -1,7 +1,6 @@
 # Saurabh Deochake
 
-> Personal website of Saurabh Deochake: research publications, a blog on
-> cloud, containers, and AI, and portfolio pages. Research pages are
+> Personal website of Saurabh Deochake, covering research publications and blog posts on interesting problems in Cloud Computing and AI Security. Research pages are
 > static, self-contained summaries (abstract, research problem,
 > contributions, methodology, findings, BibTeX) with ScholarlyArticle
 > JSON-LD and Google Scholar citation metadata.
