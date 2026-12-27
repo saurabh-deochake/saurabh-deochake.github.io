@@ -4,11 +4,15 @@ title: "ABACUS: A FinOps Service for Cloud Cost Optimization"
 authors:
   - name: "Saurabh Deochake"
 date_published: "2024-12-22"
+doi: "10.48550/arXiv.2501.14753"
+publisher: "Cornell University"
+publisher_url: "https://arxiv.org/abs/2501.14753"
 arxiv_id: "2501.14753"
 pdf_url: "https://arxiv.org/pdf/2501.14753"
 pdf_rights_confirmed: true
 venue: "arXiv preprint arXiv:2501.14753"
 venue_type: "preprint"
+pages: "NA"
 bibtex_file: "/assets/bibliography/abacus-finops-cloud-cost-optimization.bib"
 abstract: >
   In recent years, as more enterprises have moved their infrastructure to the cloud, significant challenges have emerged in achieving holistic cloud spend visibility and cost optimization. FinOps practices provide a way for enterprises to achieve these business goals by optimizing cloud costs and bringing accountability to cloud spend. This paper presents ABACUS — Automated Budget Analysis and Cloud Usage Surveillance, a FinOps solution for optimizing cloud costs by setting budgets, enforcing those budgets through blocking new deployments, and alerting appropriate teams if spending breaches a budget threshold. ABACUS also leverages best practices like Infrastructure-as-Code to alert engineering teams of the expected cost of deployment before resources are deployed in the cloud. Finally, future research directions are proposed to advance the state of the art in this important field.
@@ -24,6 +28,8 @@ bibtex: |
     author = {Deochake, Saurabh},
     journal = {arXiv preprint arXiv:2501.14753},
     year = {2024},
+    doi = {10.48550/arXiv.2501.14753},
+    publisher = {Cornell University},
     archivePrefix = {arXiv},
     eprint = {2501.14753},
     primaryClass = {cs.CR}

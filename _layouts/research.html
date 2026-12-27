@@ -24,7 +24,7 @@ layout: default
     <p class="research-venue">
       {% if page.venue %}<span>{{ page.venue }}</span>{% endif %}
       {% if page.date_published %} · <time datetime="{{ page.date_published }}">{{ page.date_published | date: "%B %d, %Y" }}</time>{% endif %}
-      {% if page.pages %} · pp. {{ page.pages }}{% endif %}
+      {% if page.pages %}{% if page.pages == "NA" %} · NA{% else %} · pp. {{ page.pages }}{% endif %}{% endif %}
     </p>
 
     <div class="research-actions">
@@ -64,7 +64,7 @@ layout: default
       </div>
       <div>
         <dt>Pages</dt>
-        <dd>{% if page.pages %}pp. {{ page.pages }}{% else %}TODO{% endif %}</dd>
+        <dd>{% if page.pages %}{% if page.pages == "NA" %}NA{% else %}pp. {{ page.pages }}{% endif %}{% else %}TODO{% endif %}</dd>
       </div>
       <div>
         <dt>DOI</dt>
@@ -81,7 +81,7 @@ layout: default
     <h2>Citation</h2>
     {% assign last_author_index = page.authors.size | minus: 1 %}
     <p class="research-citation-text">
-      {% for author in page.authors %}{{ author.name }}{% unless forloop.last %}{% if forloop.index == last_author_index %}{% if page.authors.size > 2 %}, and {% else %} and {% endif %}{% else %}, {% endif %}{% endunless %}{% endfor %}. “{{ page.title }}.”{% if page.venue %} {{ page.venue }}{% endif %}{% if page.pages %}, pp. {{ page.pages }}{% endif %}{% if page.date_published %}, {{ page.date_published | date: "%B %d, %Y" }}{% endif %}.{% if page.doi %} DOI: <a href="https://doi.org/{{ page.doi }}">{{ page.doi }}</a>.{% endif %}
+      {% for author in page.authors %}{{ author.name }}{% unless forloop.last %}{% if forloop.index == last_author_index %}{% if page.authors.size > 2 %}, and {% else %} and {% endif %}{% else %}, {% endif %}{% endunless %}{% endfor %}. “{{ page.title }}.”{% if page.venue %} {{ page.venue }}{% endif %}{% if page.pages and page.pages != "NA" %}, pp. {{ page.pages }}{% endif %}{% if page.date_published %}, {{ page.date_published | date: "%B %d, %Y" }}{% endif %}.{% if page.doi %} DOI: <a href="https://doi.org/{{ page.doi }}">{{ page.doi }}</a>.{% endif %}
     </p>
     {% if page.bibtex_file %}
     <p class="research-citation-links">

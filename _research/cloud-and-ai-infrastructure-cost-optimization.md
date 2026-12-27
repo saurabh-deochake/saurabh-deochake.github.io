@@ -4,11 +4,15 @@ title: "Cloud and AI Infrastructure Cost Optimization: A Comprehensive Review of
 authors:
   - name: "Saurabh Deochake"
 date_published: "2023-07-24"
+doi: "10.48550/arXiv.2307.12479"
+publisher: "Cornell University"
+publisher_url: "https://arxiv.org/abs/2307.12479"
 arxiv_id: "2307.12479"
 pdf_url: "https://arxiv.org/pdf/2307.12479"
 pdf_rights_confirmed: true
 venue: "arXiv preprint arXiv:2307.12479"
 venue_type: "preprint"
+pages: "NA"
 bibtex_file: "/assets/bibliography/cloud-and-ai-infrastructure-cost-optimization.bib"
 abstract: >
   Cloud computing has revolutionized the way organizations manage their IT infrastructure, but it has also introduced new challenges, such as managing cloud costs. The rapid adoption of artificial intelligence (AI) and machine learning (ML) workloads has further amplified these challenges, with GPU compute now representing 40–60% of technical budgets for AI-focused organizations. This paper provides a comprehensive review of cloud and AI infrastructure cost optimization techniques, covering traditional cloud pricing models, resource allocation strategies, and emerging approaches for managing AI/ML workloads. We examine the dramatic cost reductions in large language model (LLM) inference which has decreased by approximately 10× annually since 2021 and explore techniques such as model quantization, GPU instance selection, and inference optimization. Real-world case studies from Amazon Prime Video, Pinterest, Cloudflare, and Netflix showcase practical application of these techniques. Our analysis reveals that organizations can achieve 50–90% cost savings through strategic optimization approaches. Future research directions in automated optimization, sustainability, and AI-specific cost management are proposed to advance the state of the art in this rapidly evolving field.
@@ -25,6 +29,8 @@ bibtex: |
     author = {Deochake, Saurabh},
     journal = {arXiv preprint arXiv:2307.12479},
     year = {2023},
+    doi = {10.48550/arXiv.2307.12479},
+    publisher = {Cornell University},
     archivePrefix = {arXiv},
     eprint = {2307.12479},
     primaryClass = {cs.CR}

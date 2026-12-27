@@ -7,11 +7,15 @@ authors:
   - name: "Ridip De"
   - name: "Anish Grover"
 date_published: "2018-08-17"
+doi: "10.48550/arXiv.1808.08192"
+publisher: "Cornell University"
+publisher_url: "https://arxiv.org/abs/1808.08192"
 arxiv_id: "1808.08192"
 pdf_url: "https://arxiv.org/pdf/1808.08192"
 pdf_rights_confirmed: true
 venue: "arXiv preprint arXiv:1808.08192"
 venue_type: "preprint"
+pages: "NA"
 bibtex_file: "/assets/bibliography/comparative-study-virtual-machines-containers.bib"
 abstract: >
   This paper presents a comparative study of virtual machines (VMs) and containers for DevOps developers. The study explores the benefits and drawbacks of each technology in terms of their functionality, performance, security, and resource utilization. The paper examines the underlying architecture of VMs and containers, and how they differ from each other. The study includes a series of experiments that compare the performance and resource utilization of VMs and containers in different scenarios. The experiments evaluate factors such as startup time, memory usage, disk I/O, network latency, scalability, and administrative overhead. Finally, the paper provides recommendations for DevOps developers on which technology to choose based on their specific requirements and use cases. Overall, the study aims to provide a comprehensive understanding of the strengths and limitations of VMs and containers, helping developers to make informed decisions when choosing between them.
@@ -28,6 +32,8 @@ bibtex: |
     author = {Deochake, Saurabh and Maheshwari, Sumit and De, Ridip and Grover, Anish},
     journal = {arXiv preprint arXiv:1808.08192},
     year = {2018},
+    doi = {10.48550/arXiv.1808.08192},
+    publisher = {Cornell University},
     archivePrefix = {arXiv},
     eprint = {1808.08192},
     primaryClass = {cs.CR}
