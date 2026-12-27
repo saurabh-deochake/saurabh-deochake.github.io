@@ -4,7 +4,7 @@ permalink: /research/
 title: research
 description: Publications.
 nav: true
-nav_order: 1
+nav_order: 2
 ---
 
 <div class="research-index">

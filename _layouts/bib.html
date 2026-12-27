@@ -30,7 +30,13 @@
     {{reference}}
     {%- else %}
     <!-- Title -->
-    <div class="title" itemprop="name">{{entry.title}}</div>
+    <div class="title" itemprop="name">
+      {%- if entry.research -%}
+      <a href="{{ entry.research | prepend: '/research/' | append: '/' | relative_url }}" itemprop="url">{{ entry.title }}</a>
+      {%- else -%}
+      {{ entry.title }}
+      {%- endif -%}
+    </div>
     <!-- Author -->
     <div class="author">
       {% assign author_array_size = entry.author_array | size %}
