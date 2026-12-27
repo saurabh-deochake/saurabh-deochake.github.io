@@ -32,6 +32,5 @@ Decision Support Systems (DSS) that facilitate informed decision-making benefit 
 
 The technological frontiers discussed in the paper span a wide range of domains, each with its own set of challenges and promising avenues for future research. I truly believe that the evolving landscape of IT and computer science holds the key to shaping a more connected, secure, and efficient future, from securing digital networks to providing farmers with intelligent decision-making tools.
 
-Download
-========
+## Download
 You can download and review the Open Access version of the paper at [IJCA Journal](http://dx.doi.org/10.5120/ijca2023923183) or [Elsevier SSRN Electronic Journal](https://ssrn.com/abstract=4560193).
