@@ -145,6 +145,12 @@
       {%- if entry.bibtex_show %}
       <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
       {%- endif %}
+      {%- if entry.doi %}
+      <a href="https://doi.org/{{ entry.doi }}" class="btn btn-sm z-depth-0" role="button">DOI</a>
+      {%- endif %}
+      {%- if entry.research %}
+      <a href="{{ entry.research | prepend: '/research/' | append: '/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">Page</a>
+      {%- endif %}
       {%- if entry.html %}
       <a href="{{ entry.html }}" class="btn btn-sm z-depth-0" role="button" itemprop="url">HTML</a>
       {%- endif %}
