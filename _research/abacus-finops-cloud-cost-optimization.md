@@ -4,6 +4,7 @@ title: "ABACUS: A FinOps Service for Cloud Cost Optimization"
 authors:
   - name: "Saurabh Deochake"
 date_published: "2024-12-22"
+date_modified: "2024-12-22"
 doi: "10.48550/arXiv.2501.14753"
 publisher: "Cornell University"
 publisher_url: "https://arxiv.org/abs/2501.14753"

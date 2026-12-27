@@ -19,6 +19,5 @@ The paper provides readers with a comprehensive toolkit for developing tailored 
 
 Overall, "Cloud Cost Optimization: A Comprehensive Review of Strategies and Case Studies" is an excellent resource for cloud architects, IT managers, and decision-makers navigating the complexities of cloud cost management. The paper not only provides a thorough understanding of cost optimization techniques, but it also inspires readers to maximize their return on investment by realizing the full potential of cloud services.
 
-Download
-========
+## Download
 You can download and review the preprint PDF on this paper at [arXiv](https://arxiv.org/abs/2307.12479) or [Elsevier SSRN Electronic Journal](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4519171).

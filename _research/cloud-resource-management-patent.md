@@ -5,6 +5,7 @@ authors:
   - name: "Saurabh Ravindra Deochake"
     affiliation: "Twitter, Inc."
 date_published: "2024-01-18"
+date_modified: "2024-01-18"
 publisher: "USPTO"
 publisher_url: "https://patents.google.com/patent/US20240020605A1/en"
 venue: "US Patent Application Publication US20240020605A1"

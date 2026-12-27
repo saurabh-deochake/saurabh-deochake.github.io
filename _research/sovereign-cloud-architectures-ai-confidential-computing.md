@@ -3,6 +3,8 @@ layout: research
 title: "Sovereign Cloud Architectures for AI and Confidential Computing"
 authors:
   - name: "Saurabh Deochake"
+date_published: "2026-01-01"
+date_modified: "2026-01-01"
 doi: "10.2139/ssrn.6324759"
 publisher: "Elsevier BV"
 publisher_url: "https://www.ssrn.com/abstract=6324759"

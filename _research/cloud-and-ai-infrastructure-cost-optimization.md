@@ -4,6 +4,7 @@ title: "Cloud and AI Infrastructure Cost Optimization: A Comprehensive Review of
 authors:
   - name: "Saurabh Deochake"
 date_published: "2023-07-24"
+date_modified: "2023-07-24"
 doi: "10.48550/arXiv.2307.12479"
 publisher: "Cornell University"
 publisher_url: "https://arxiv.org/abs/2307.12479"

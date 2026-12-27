@@ -4,6 +4,7 @@ title: "Heartbeat-Bound Hierarchical Credentials: Cryptographic Revocation for A
 authors:
   - name: "Saurabh Deochake"
 date_published: "2026-05-20"
+date_modified: "2026-05-20"
 doi: "10.48550/arXiv.2605.20704"
 publisher: "Cornell University"
 publisher_url: "https://arxiv.org/abs/2605.20704"

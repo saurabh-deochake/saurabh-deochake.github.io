@@ -2,6 +2,13 @@
     <footer class="fixed-bottom">
       <div class="container mt-0">
         &copy; Copyright {{ site.time | date: '%Y' }} {{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}. {{ site.footer_text }}
+        <nav aria-label="Footer">
+          <a href="{{ '/about/' | relative_url }}">About</a> &middot;
+          <a href="{{ '/contact/' | relative_url }}">Contact</a> &middot;
+          <a href="{{ '/privacy/' | relative_url }}">Privacy</a> &middot;
+          <a href="{{ '/terms/' | relative_url }}">Terms</a> &middot;
+          <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+        </nav>
         {%- if site.impressum_path -%}
         <a href="{{ site.url }}{{ site.baseurl }}{{ site.impressum_path }}">Impressum</a>.
         {%- endif -%}
@@ -14,6 +21,13 @@
     <footer class="sticky-bottom mt-5">
       <div class="container">
         &copy; Copyright {{ site.time | date: '%Y' }} {{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}. {{ site.footer_text }}
+        <nav aria-label="Footer">
+          <a href="{{ '/about/' | relative_url }}">About</a> &middot;
+          <a href="{{ '/contact/' | relative_url }}">Contact</a> &middot;
+          <a href="{{ '/privacy/' | relative_url }}">Privacy</a> &middot;
+          <a href="{{ '/terms/' | relative_url }}">Terms</a> &middot;
+          <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+        </nav>
         {%- if site.impressum_path -%}
         <a href="{{ site.url }}{{ site.baseurl }}{{ site.impressum_path }}">Impressum</a>.
         {%- endif -%}

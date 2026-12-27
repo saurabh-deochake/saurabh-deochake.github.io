@@ -3,6 +3,7 @@ permalink: /robots.txt
 ---
 # Allow all standard crawlers
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Disallow:
 
 # Explicitly allow AI-powered search crawlers for visibility

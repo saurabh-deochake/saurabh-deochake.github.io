@@ -40,13 +40,13 @@ System re architecture covers microservices versus monolithic design, VM to cont
 
 ## Case Studies
 
-### Amazon Prime Video
+## Amazon Prime Video
 
 Prime Video operated an audio video monitoring service built as a distributed microservices architecture using AWS Step Functions for orchestration and Amazon S3 for frame storage. At scale, the per state transition pricing of Step Functions and Tier 1 S3 calls made the architecture prohibitively expensive.
 
 The team re architected the service to a monolith with all components running in a single process. This eliminated the need for Step Functions and S3 entirely. The result was a 90 percent reduction in cost and the ability to handle more traffic. The case study demonstrates that microservices are not automatically the more cost effective choice.
 
-### Pinterest
+## Pinterest
 
 Pinterest ran Flink data processing clusters on YARN and encountered noisy neighbor problems, CPU banding, and inefficient resource allocation.
 

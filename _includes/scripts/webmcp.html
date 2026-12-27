@@ -1,0 +1,16 @@
+<script>
+  // WebMCP: expose site resources to in-browser agents.
+  document.addEventListener('DOMContentLoaded', function () {
+    if (!('modelContext' in navigator) || !navigator.modelContext || typeof navigator.modelContext.registerTool !== 'function') {
+      return;
+    }
+    navigator.modelContext.registerTool({
+      name: 'get_site_index',
+      description: 'Return the llms.txt index of research pages, site pages, and blog posts for saurabhdeochake.com.',
+      inputSchema: { type: 'object', properties: {} },
+      execute: function () {
+        return { url: '{{ "/llms.txt" | relative_url }}', note: 'Fetch this plain-text index to discover all research pages, site pages, and blog posts.' };
+      }
+    });
+  });
+</script>

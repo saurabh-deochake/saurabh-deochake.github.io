@@ -223,6 +223,31 @@
         "@context": "https://schema.org"
       }
     </script>
+
+<script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}",
+        "url": "{{ site.url }}",
+        "logo": "{{ '/assets/img/profile_picture.png' | prepend: site.baseurl | prepend: site.url }}",
+        "email": "{{ site.email }}",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "{{ site.email }}",
+          "name": "{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}",
+          "url": "{{ site.url }}"
+        },
+        {% if sameaslinks != blank -%}
+        "sameAs": {{ sameaslinks }},
+        {%- endif %}
+        "founder": {
+          "@type": "Person",
+          "name": "{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}",
+          "email": "{{ site.email }}"
+        }
+      }
+    </script>
 {%- endif %}
 {%- endif %}
 

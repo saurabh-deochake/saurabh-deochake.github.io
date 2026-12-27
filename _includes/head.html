@@ -29,6 +29,8 @@
     {% endif %}
     <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
     <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
+    <link rel="alternate" type="text/plain" title="llms.txt" href="{{ '/llms.txt' | relative_url }}">
+    <link rel="alternate" type="text/markdown" title="Markdown version (llms.txt)" href="{{ '/llms.txt' | relative_url }}">
 
     <!-- Dark Mode -->
     {% if site.enable_darkmode %}

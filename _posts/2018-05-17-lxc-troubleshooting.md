@@ -9,8 +9,7 @@ categories: troubleshooting
 ---
 This problem occurs especially when LXC Containers are run on a host machine with CentOS distribution. When we want to create an user inside the container, we get an error which says `..... is not authorized to change the password of <user_name>`.    
 
-The Problem
-========
+## The Problem
 This problem occurs especially when LXC Containers are run on a host machine with CentOS distribution. When we want to create an user inside the container, we get an error which says "..... is not authorized to change the password of user_name". A snippet of the error is shown below:    
 ```
 [~]# passwd testuser
@@ -18,8 +17,7 @@ This problem occurs especially when LXC Containers are run on a host machine wit
 passwd: unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023 is not authorized to change the password of testuser
 ```
 
-The Solution 
-========
+## The Solution
 The culprit behind this problem usually is SELinux. When set to "Enforcing" or "Permissive", the SELinux would deny the user to change user parameters inside the containers like passwords as we encountered in the problem. Though, it is not safe to disable SELinux; we can solve above problem temporarily by checking the status of SELinux and disabling it. To get the "passwd" command work inside the container, follow the steps below:    
 
 1. Check SELinux settings on CentOS Host Machine    
