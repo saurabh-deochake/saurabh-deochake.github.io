@@ -28,7 +28,7 @@
 
 ## Site
 
-- [About](https://saurabhdeochake.com/about/)
+- [About](https://saurabhdeochake.com/)
 - [Publications](https://saurabhdeochake.com/publications/)
 - [CV](https://saurabhdeochake.com/cv/)
 - [Projects](https://saurabhdeochake.com/projects/)
@@ -37,15 +37,15 @@
 
 ## Blog posts
 
-- [LXC - In a Nutshell](https://saurabhdeochake.com/blog/lxc/) (2014-02-14)
-- [[Solved] Python Pynotify- gio.Error: The connection is closed](https://saurabhdeochake.com/blog/python-gio/) (2015-03-15)
-- [Kubernetes on CentOS 7.0](https://saurabhdeochake.com/blog/kubernetes-centos/) (2017-07-24)
-- [Cgroups and Containers](https://saurabhdeochake.com/blog/cgroups/) (2017-08-26)
-- [Libvirt - a virtual machine management API](https://saurabhdeochake.com/blog/libvirt/) (2017-08-27)
-- [LXC Containers Not Authorized to Change Passwords](https://saurabhdeochake.com/blog/lxc-troubleshooting/) (2018-05-17)
-- [Cloud Cost Optimization - Strategies and Case Studies](https://saurabhdeochake.com/blog/cost-optimization/) (2023-07-30)
-- [Trends in Computer Science and Information Technology Research](https://saurabhdeochake.com/blog/trends-in-research/) (2023-11-25)
-- [What I Learned Writing a Comprehensive Review on Cloud Cost Optimization](https://saurabhdeochake.com/blog/cloud-cost-optimization-what-the-data-says/) (2025-01-19)
+- [LXC - In a Nutshell](https://saurabhdeochake.com/blog/2014/lxc/) (2014-02-14)
+- [[Solved] Python Pynotify- gio.Error: The connection is closed](https://saurabhdeochake.com/blog/2015/python-gio/) (2015-03-15)
+- [Kubernetes on CentOS 7.0](https://saurabhdeochake.com/blog/2017/kubernetes-centos/) (2017-07-24)
+- [Cgroups and Containers](https://saurabhdeochake.com/blog/2017/cgroups/) (2017-08-26)
+- [Libvirt - a virtual machine management API](https://saurabhdeochake.com/blog/2017/libvirt/) (2017-08-27)
+- [LXC Containers Not Authorized to Change Passwords](https://saurabhdeochake.com/blog/2018/lxc-troubleshooting/) (2018-05-17)
+- [Cloud Cost Optimization - Strategies and Case Studies](https://saurabhdeochake.com/blog/2023/cost-optimization/) (2023-07-30)
+- [Trends in Computer Science and Information Technology Research](https://saurabhdeochake.com/blog/2023/trends-in-research/) (2023-11-25)
+- [What I Learned Writing a Comprehensive Review on Cloud Cost Optimization](https://saurabhdeochake.com/blog/2025/cloud-cost-optimization-what-the-data-says/) (2025-01-19)
 
 ## Notes
 
