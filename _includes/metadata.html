@@ -233,10 +233,14 @@
         "name": "{{ site.first_name }}{% if site.middle_name %} {{ site.middle_name }}{% endif %} {{ site.last_name }}",
         "url": "{{ site.url }}",
         "logo": "{{ '/assets/img/profile_picture.png' | prepend: site.baseurl | prepend: site.url }}",
+        {%- if site.email %}
         "email": "{{ site.email }}",
+        {%- endif %}
         "contactPoint": {
           "@type": "ContactPoint",
+          {%- if site.email %}
           "email": "{{ site.email }}",
+          {%- endif %}
           "name": "{{ site.first_name }}{% if site.middle_name %} {{ site.middle_name }}{% endif %} {{ site.last_name }}",
           "url": "{{ site.url }}"
         },
@@ -245,8 +249,8 @@
         {%- endif %}
         "founder": {
           "@type": "Person",
-          "name": "{{ site.first_name }}{% if site.middle_name %} {{ site.middle_name }}{% endif %} {{ site.last_name }}",
-          "email": "{{ site.email }}"
+          "name": "{{ site.first_name }}{% if site.middle_name %} {{ site.middle_name }}{% endif %} {{ site.last_name }}"{% if site.email %},
+          "email": "{{ site.email }}"{% endif %}
         }
       }
     </script>
