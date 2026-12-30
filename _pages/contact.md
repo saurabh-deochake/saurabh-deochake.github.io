@@ -8,8 +8,6 @@ nav: false
 
 ## Contact
 
-You can reach me by email at [saurabh.deochake@gmail.com](mailto:saurabh.deochake@gmail.com).
-
 You can also find me on:
 
 - [GitHub](https://github.com/saurabh-deochake)

@@ -6,8 +6,10 @@
           <a href="{{ '/' | relative_url }}">About</a> &middot;
           <a href="{{ '/contact/' | relative_url }}">Contact</a> &middot;
           <a href="{{ '/privacy/' | relative_url }}">Privacy</a> &middot;
-          <a href="{{ '/terms/' | relative_url }}">Terms</a> &middot;
+          <a href="{{ '/terms/' | relative_url }}">Terms</a>
+          {%- if site.email %} &middot;
           <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+          {%- endif %}
         </nav>
         {%- if site.impressum_path -%}
         <a href="{{ site.url }}{{ site.baseurl }}{{ site.impressum_path }}">Impressum</a>.
@@ -25,8 +27,10 @@
           <a href="{{ '/' | relative_url }}">About</a> &middot;
           <a href="{{ '/contact/' | relative_url }}">Contact</a> &middot;
           <a href="{{ '/privacy/' | relative_url }}">Privacy</a> &middot;
-          <a href="{{ '/terms/' | relative_url }}">Terms</a> &middot;
+          <a href="{{ '/terms/' | relative_url }}">Terms</a>
+          {%- if site.email %} &middot;
           <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+          {%- endif %}
         </nav>
         {%- if site.impressum_path -%}
         <a href="{{ site.url }}{{ site.baseurl }}{{ site.impressum_path }}">Impressum</a>.
