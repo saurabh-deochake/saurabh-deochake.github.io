@@ -14,7 +14,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <title>
     {%- if site.title == "blank" -%}
-    {%- capture title -%}{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}{%- endcapture -%}
+    {%- capture title -%}{{ site.first_name }}{% if site.middle_name %} {{ site.middle_name }}{% endif %} {{ site.last_name }}{%- endcapture -%}
     {%- else -%}
     {%- capture title -%}{{ site.title }}{%- endcapture -%}
     {%- endif -%}
@@ -30,7 +30,7 @@
     {{ title }}
     {%- endif -%}
 </title>
-<meta name="author" content="{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}" />
+<meta name="author" content="{{ site.first_name }}{% if site.middle_name %} {{ site.middle_name }}{% endif %} {{ site.last_name }}" />
 <meta name="description"
     content="{%- if page.description -%}{{ page.description }}{%- else -%}{{ site.description }}{%- endif -%}" />
 {%- if page.keywords or site.keywords %}
@@ -50,19 +50,21 @@
 <meta property="og:description"
     content="{%- if page.description -%}{{ page.description }}{%- else -%}{{ site.description }}{%- endif -%}" />
 {% if page.og_image or site.og_image -%}
+{%- assign og_image_path = page.og_image | default: site.og_image -%}
 <meta property="og:image"
-    content="{%- if page.og_image -%}{{ page.og_image }}{%- else -%}{{ site.og_image }}{%- endif -%}" />
+    content="{% if og_image_path contains '://' %}{{ og_image_path }}{% else %}{{ site.url }}{{ site.baseurl }}{{ og_image_path }}{% endif %}" />
 {%- endif %}
 <meta property="og:locale" content="{{ site.lang }}" />
 
 <!-- Twitter card -->
-<meta name="twitter:card" content="summary" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="{%- if page.title -%}{{ page.title }}{%- else -%}{{ title }}{%- endif -%}" />
 <meta name="twitter:description"
     content="{%- if page.description -%}{{ page.description }}{%- else -%}{{ site.description }}{%- endif -%}" />
 {% if page.og_image or site.og_image -%}
+{%- assign og_image_path = page.og_image | default: site.og_image -%}
 <meta name="twitter:image"
-    content="{%- if page.og_image -%}{{ page.og_image }}{%- else -%}{{ site.og_image }}{%- endif -%}" />
+    content="{% if og_image_path contains '://' %}{{ og_image_path }}{% else %}{{ site.url }}{{ site.baseurl }}{{ og_image_path }}{% endif %}" />
 {%- endif %}
 {% if site.twitter_username -%}
 <meta name="twitter:site" content="@{{ site.twitter_username }}" />
@@ -195,7 +197,7 @@
         "author":
         {
           "@type": "Person",
-          "name": "{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}"
+          "name": "{{ site.first_name }}{% if site.middle_name %} {{ site.middle_name }}{% endif %} {{ site.last_name }}"
         },
         "url": "{{ page.url | prepend: site.baseurl | prepend: site.url | remove_first: 'index.html' }}",
         "@type": "WebSite",
@@ -204,7 +206,7 @@
         {% if sameaslinks != blank -%}
         "sameAs": {{ sameaslinks }},
         {%- endif %}
-        "name": "{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}",
+        "name": "{{ site.first_name }}{% if site.middle_name %} {{ site.middle_name }}{% endif %} {{ site.last_name }}",
         "jobTitle": "{{ site.job_title }}",
         "worksFor": {
           "@type": "Organization",
@@ -228,14 +230,14 @@
       {
         "@context": "https://schema.org",
         "@type": "Organization",
-        "name": "{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}",
+        "name": "{{ site.first_name }}{% if site.middle_name %} {{ site.middle_name }}{% endif %} {{ site.last_name }}",
         "url": "{{ site.url }}",
         "logo": "{{ '/assets/img/profile_picture.png' | prepend: site.baseurl | prepend: site.url }}",
         "email": "{{ site.email }}",
         "contactPoint": {
           "@type": "ContactPoint",
           "email": "{{ site.email }}",
-          "name": "{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}",
+          "name": "{{ site.first_name }}{% if site.middle_name %} {{ site.middle_name }}{% endif %} {{ site.last_name }}",
           "url": "{{ site.url }}"
         },
         {% if sameaslinks != blank -%}
@@ -243,15 +245,10 @@
         {%- endif %}
         "founder": {
           "@type": "Person",
-          "name": "{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}",
+          "name": "{{ site.first_name }}{% if site.middle_name %} {{ site.middle_name }}{% endif %} {{ site.last_name }}",
           "email": "{{ site.email }}"
         }
       }
     </script>
 {%- endif %}
 {%- endif %}
-
-{% if page.layout != 'research' %}
-<!-- Canonical URL -->
-<link rel="canonical" href="{{ page.url | prepend: site.baseurl | prepend: site.url | remove_first: 'index.html' }}">
-{% endif %}

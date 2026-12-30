@@ -8,7 +8,11 @@ layout: default
 
 {%- assign post_url = page.url | prepend: site.baseurl | prepend: site.url | remove_first: 'index.html' -%}
 {%- assign post_image = page.og_image | default: site.og_image -%}
-{%- assign author_name = site.first_name | append: " " | append: site.middle_name | append: " " | append: site.last_name | strip -%}
+{%- assign author_name = site.first_name -%}
+{%- if site.middle_name -%}
+  {%- assign author_name = author_name | append: " " | append: site.middle_name -%}
+{%- endif -%}
+{%- assign author_name = author_name | append: " " | append: site.last_name -%}
 
 <!-- BlogPosting Schema.org JSON-LD -->
 <script type="application/ld+json">
